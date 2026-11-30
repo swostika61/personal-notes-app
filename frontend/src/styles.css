@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f6f3ec;
+  color: #21312b;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 18px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: end;
+  margin-bottom: 22px;
+}
+
+.header h1 {
+  margin: 0 0 6px;
+}
+
+.header p {
+  margin: 0;
+  color: #64736c;
+}
+
+.search-input,
+.note-form input,
+.note-form textarea {
+  width: 100%;
+  border: 1px solid #cfd8d2;
+  border-radius: 10px;
+  padding: 12px;
+  font: inherit;
+  background: white;
+}
+
+.search-input {
+  max-width: 280px;
+}
+
+.note-form {
+  background: white;
+  border: 1px solid #e1ddd2;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.note-form h2 {
+  margin-top: 0;
+}
+
+.note-form textarea {
+  margin-top: 12px;
+  resize: vertical;
+}
+
+.form-actions,
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+button {
+  border: 0;
+  border-radius: 9px;
+  padding: 10px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.primary-button {
+  background: #245c46;
+  color: white;
+}
+
+.plain-button {
+  background: #e8eee9;
+  color: #21312b;
+}
+
+.danger-button {
+  background: #f7e3df;
+  color: #8d2f22;
+}
+
+.note-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.note-card {
+  background: white;
+  border: 1px solid #e1ddd2;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.note-card h3 {
+  margin-top: 0;
+}
+
+.note-card p {
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+
+.note-card small {
+  color: #64736c;
+}
+
+.error-text {
+  color: #8d2f22;
+}
+
+.empty-text {
+  color: #64736c;
+}
+
+@media (max-width: 650px) {
+  .header {
+    display: block;
+  }
+
+  .search-input {
+    max-width: none;
+    margin-top: 16px;
+  }
+}
